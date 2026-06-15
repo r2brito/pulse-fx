@@ -1,0 +1,22 @@
+{
+  "name": "pulse-fx",
+  "private": true,
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev --parallel",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "test": "turbo run test",
+    "db:migrate": "pnpm --filter @pulse-fx/api run db:migrate",
+    "db:seed": "pnpm --filter @pulse-fx/api run db:seed",
+    "db:reset": "pnpm --filter @pulse-fx/api run db:reset"
+  },
+  "devDependencies": {
+    "turbo": "^2.5.4",
+    "typescript": "^5.8.3"
+  },
+  "packageManager": "pnpm@9.15.0",
+  "engines": {
+    "node": ">=20"
+  }
+}
